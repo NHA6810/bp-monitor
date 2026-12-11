@@ -3886,5 +3886,14 @@
     "diastolic": 91,
     "pulse": 73,
     "note": "晨起洗漱完毕"
+  },
+  {
+    "id": 442,
+    "record_date": "2026-12-11",
+    "record_time": "15:17",
+    "systolic": 125,
+    "diastolic": 76,
+    "pulse": 69,
+    "note": ""
   }
 ]
